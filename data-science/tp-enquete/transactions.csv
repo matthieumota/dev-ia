@@ -1,0 +1,136 @@
+date,employee_id,label,amount
+2026-10-01,133,Restaurant,-35
+2026-10-02,120,Supermarché,-55
+2026-10-02,120,Restaurant,-31
+2026-10-03,112,Essence,-42
+2026-10-04,133,Restaurant,-40
+2026-10-04,133,Supermarché,-149
+2026-10-04,133,Remboursement ami,58
+2026-10-04,112,Essence,-79
+2026-10-04,120,Essence,-83
+2026-10-07,133,Essence,-62
+2026-10-07,133,Remboursement ami,66
+2026-10-08,120,Restaurant,-64
+2026-10-09,112,Loyer,-830
+2026-10-09,112,Supermarché,-145
+2026-10-09,120,Essence,-89
+2026-10-10,112,Remboursement ami,47
+2026-10-10,107,Essence,-40
+2026-10-10,112,Restaurant,-25
+2026-10-11,107,Loyer,-703
+2026-10-11,120,Remboursement ami,11
+2026-10-11,112,Supermarché,-122
+2026-10-12,107,Supermarché,-44
+2026-10-13,120,Essence,-65
+2026-10-13,112,Restaurant,-30
+2026-10-13,120,Loyer,-826
+2026-10-15,133,Remboursement ami,37
+2026-10-15,107,Restaurant,-53
+2026-10-16,112,Supermarché,-64
+2026-10-16,120,Remboursement ami,74
+2026-10-16,107,Restaurant,-67
+2026-10-17,133,Essence,-88
+2026-10-18,133,Loyer,-704
+2026-10-18,120,Supermarché,-25
+2026-10-18,107,Essence,-86
+2026-10-18,112,Remboursement ami,39
+2026-10-18,112,Remboursement ami,40
+2026-10-19,133,Restaurant,-38
+2026-10-19,120,Supermarché,-59
+2026-10-19,133,Essence,-48
+2026-10-19,133,Essence,-45
+2026-10-20,133,Restaurant,-38
+2026-10-20,107,Loyer,-1099
+2026-10-21,133,Restaurant,-38
+2026-10-21,133,Supermarché,-100
+2026-10-21,133,Loyer,-683
+2026-10-21,120,Essence,-47
+2026-10-21,112,Essence,-89
+2026-10-22,107,Remboursement ami,73
+2026-10-22,107,Remboursement ami,20
+2026-10-22,133,Remboursement ami,32
+2026-10-22,120,Supermarché,-100
+2026-10-23,133,Remboursement ami,25
+2026-10-24,120,Loyer,-659
+2026-10-24,112,Restaurant,-60
+2026-10-25,133,Restaurant,-21
+2026-10-25,133,Restaurant,-53
+2026-10-26,107,Supermarché,-170
+2026-10-26,120,Supermarché,-168
+2026-10-27,120,Restaurant,-38
+2026-10-27,107,Loyer,-891
+2026-10-27,112,Supermarché,-80
+2026-10-27,133,Restaurant,-25
+2026-10-27,112,Supermarché,-138
+2026-10-28,133,Loyer,-701
+2026-10-28,112,Salaire DataCorp,3283
+2026-10-28,107,Salaire DataCorp,2883
+2026-10-28,120,Salaire DataCorp,3098
+2026-10-28,120,Essence,-66
+2026-10-28,133,Salaire DataCorp,3242
+2026-10-28,120,Loyer,-904
+2026-10-30,107,Essence,-58
+2026-10-30,107,Essence,-42
+2026-10-31,107,Loyer,-1072
+2026-10-31,133,Supermarché,-51
+2026-10-31,112,Loyer,-655
+2026-10-31,112,Essence,-49
+2026-10-31,107,Essence,-58
+2026-10-31,107,Restaurant,-22
+2026-11-01,112,Supermarché,-55
+2026-11-03,133,Supermarché,-86
+2026-11-04,107,Supermarché,-50
+2026-11-05,112,Loyer,-700
+2026-11-05,107,Remboursement ami,15
+2026-11-06,112,Restaurant,-30
+2026-11-06,112,Supermarché,-66
+2026-11-07,112,Supermarché,-77
+2026-11-07,107,Loyer,-783
+2026-11-08,107,Remboursement ami,61
+2026-11-08,133,Loyer,-770
+2026-11-08,112,Restaurant,-48
+2026-11-09,107,Remboursement ami,10
+2026-11-10,107,Restaurant,-32
+2026-11-11,133,Loyer,-744
+2026-11-11,107,Remboursement ami,45
+2026-11-12,107,Remboursement ami,70
+2026-11-12,112,Supermarché,-122
+2026-11-13,107,Supermarché,-178
+2026-11-13,120,Restaurant,-68
+2026-11-14,112,Restaurant,-58
+2026-11-14,120,Restaurant,-49
+2026-11-15,120,Loyer,-923
+2026-11-16,112,Virement NEXADATA LTD,15000
+2026-11-16,120,Essence,-64
+2026-11-17,133,Prime ancienneté,300
+2026-11-17,107,Loyer,-888
+2026-11-17,133,Essence,-72
+2026-11-18,107,Loyer,-858
+2026-11-18,133,Supermarché,-102
+2026-11-18,112,Essence,-48
+2026-11-21,120,Restaurant,-42
+2026-11-22,112,Loyer,-855
+2026-11-23,133,Remboursement ami,11
+2026-11-23,112,Virement NEXADATA LTD,15000
+2026-11-23,133,Loyer,-906
+2026-11-23,120,Remboursement ami,12
+2026-11-24,120,Supermarché,-45
+2026-11-24,133,Remboursement ami,60
+2026-11-25,120,Supermarché,-115
+2026-11-25,112,Restaurant,-44
+2026-11-25,133,Loyer,-882
+2026-11-26,120,Supermarché,-104
+2026-11-26,133,Remboursement ami,63
+2026-11-27,112,Salaire DataCorp,3571
+2026-11-27,133,Remboursement ami,75
+2026-11-27,107,Salaire DataCorp,2975
+2026-11-27,133,Salaire DataCorp,3239
+2026-11-27,120,Salaire DataCorp,3461
+2026-11-28,112,Restaurant,-41
+2026-11-29,112,Restaurant,-15
+2026-11-29,107,Supermarché,-160
+2026-11-29,107,Supermarché,-40
+2026-11-29,107,Supermarché,-79
+2026-11-29,112,Restaurant,-53
+2026-11-30,112,Supermarché,-156
+2026-11-30,112,Essence,-74

@@ -1,0 +1,41 @@
+id,first_name,last_name,department,height,phone,plate
+101,Alice,Martin,Data,1m75,0677446522,JB-328-XX
+102,Bruno,Bernard,Direction,181,0686848884,JH-869-XV
+103,Chloé,Dubois,Infra,155,0692437103,BB-394-MV
+104,David,Thomas,Data,186 cm,0652175656,DG-357-SS
+105,Emma,Robert,Compta,179,0678932553,BF-191-WW
+106,Fabien,Richard,RH,"1,73 m",0671397604,CK-416-LS
+107,Gaëlle,Petit,Infra,191 cm,0666669073,BG-699-WV
+108,Hugo,Durand,Compta,162,0667102035,JK-996-VT
+109,Inès,Leroy,Direction,171,0666366902,KH-625-WL
+110,Julien,Moreau,Direction,"1,69 m",0627313932,AJ-786-MX
+111,Karima,Simon,Commercial,"1,85 m",0629114289,HD-970-MV
+112,Léo,Laurent,Infra,1m88,0683233523,EJ-511-RW
+113,Manon,Lefebvre,Compta,"1,87 m",0674275917,GG-307-RR
+114,Nicolas,Michel,Data,157,0630111687,KH-922-WV
+115,Océane,Garcia,RH,,0644911442,HH-623-VT
+116,Paul,David,Direction,157,0648932423,FH-931-MV
+117,Quentin,Bertrand,Sécurité,187,0644739729,HC-535-VM
+118,Rose,Roux,Sécurité,172 cm,0676896901,FB-299-TN
+119,Samir,Vincent,Commercial,"1,55 m",0622370664,AH-694-WM
+120,Théo,Fournier,Data,"1,70 m",0643264201,BK-145-WR
+121,Ursula,Morel,Sécurité,195,0657949368,CA-420-XX
+122,Victor,Girard,Compta,186 cm,0628101218,JD-584-XN
+123,Wendy,André,Direction,1m87,0649014429,BG-784-NN
+124,Xavier,Lefèvre,Compta,1m92,0651071205,JG-499-NW
+125,Yasmine,Mercier,Compta,167,0660466696,AB-498-ML
+126,Zoé,Dupont,Compta,177 cm,0696741219,FA-126-WV
+127,Antoine,Lambert,RH,1m74,0670416819,FB-609-VX
+128,Bérénice,Bonnet,Direction,,0630654844,KJ-311-TX
+129,Cyril,François,RH,184 cm,0690291676,DB-660-TL
+130,Diane,Martinez,Infra,1m66,0616071552,JA-562-PV
+131,Étienne,Legrand,Infra,184,0627332847,JD-904-WN
+132,Farah,Garnier,Infra,166,0662341080,EG-645-TM
+133,Guillaume,Faure,Sécurité,166,0635125395,FC-369-VV
+134,Hélène,Rousseau,Compta,"1,81 m",0648610449,HC-433-WV
+135,Ismaël,Blanc,Commercial,162,0680766545,JE-935-MP
+136,Jeanne,Guerin,Infra,155,0622498300,HF-517-WN
+137,Kevin,Muller,Data,"1,77 m",0631039853,FJ-803-XW
+138,Laura,Henry,Infra,162,0693320274,EJ-869-XP
+139,Mathis,Roussel,Direction,1m73,0685541950,EJ-235-MR
+140,Nadia,Nicolas,Data,"1,82 m",0632988153,BA-877-SN
